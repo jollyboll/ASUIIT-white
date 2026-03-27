@@ -1,0 +1,147 @@
+@media (max-width: 1024px) {
+    .project-content {
+        grid-template-columns: 1fr;
+        gap: 24px;
+        padding: 24px;
+    }
+    
+    .project-carousel {
+        height: 280px;
+    }
+    
+    .letter-card {
+        min-width: calc(50% - 24px);
+    }
+    
+    .team-grid-compact {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: var(--primary-dark);
+        flex-direction: column;
+        padding: 20px;
+        gap: 16px;
+        box-shadow: var(--shadow);
+    }
+    
+    .nav-links.active {
+        display: flex;
+    }
+    
+    .mobile-menu-btn {
+        display: block;
+    }
+    
+    .hero__title {
+        font-size: 2rem;
+    }
+    
+    .hero__stats {
+        flex-direction: column;
+        gap: 16px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .company-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+    
+    .company-features {
+        grid-template-columns: 1fr;
+    }
+    
+    .asu-services-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .partners-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+    
+    .letter-card {
+        min-width: calc(100% - 24px);
+    }
+    
+    .letters-carousel-container {
+        padding: 0 20px;
+    }
+    
+    .letters-prev {
+        left: -10px;
+    }
+    
+    .letters-next {
+        right: -10px;
+    }
+    
+    .reference-table th,
+    .reference-table td {
+        padding: 12px 8px;
+        font-size: 0.8rem;
+    }
+    
+    .footer__contacts {
+        flex-direction: column;
+        gap: 12px;
+    }
+    
+    .team-grid-compact {
+        grid-template-columns: 1fr;
+    }
+    
+    .team-compact-carousel {
+        height: 200px;
+    }
+    
+    .page-header h1 {
+        font-size: 1.8rem;
+    }
+    
+    .team-page-header {
+        padding: 80px 0 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 16px;
+    }
+    
+    .hero__title {
+        font-size: 1.6rem;
+    }
+    
+    .section {
+        padding: 48px 0;
+    }
+    
+    .project-info h3 {
+        font-size: 1.4rem;
+    }
+    
+    .project-carousel {
+        height: 220px;
+    }
+    
+    .project-content {
+        padding: 20px;
+    }
+    
+    .asu-description-text h3 {
+        font-size: 1.4rem;
+    }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Команда АСУ и ИТ | АЗСТРАСТСТРОЙ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Фоновая видео-карусель -->
+    <div class="video-carousel-bg">
+        <video class="bg-video active" src="assets/videos/bg-1.mp4" autoplay muted loop playsinline></video>
+        <video class="bg-video" src="assets/videos/bg-2.mp4" muted loop playsinline></video>
+        <video class="bg-video" src="assets/videos/bg-3.mp4" muted loop playsinline></video>
+        <video class="bg-video" src="assets/videos/bg-4.mp4" muted loop playsinline></video>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Хедер -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__container">
+            <div class="logo">
+                <a href="index.html" class="logo__link">
+                    <span class="logo__main">АЗСТРАСТСТРОЙ</span>
+                    <span class="logo__sub">АСУ и ИТ</span>
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html#company" class="nav-link">Компания</a>
+                <a href="index.html#asu-it" class="nav-link">АСУ и ИТ</a>
+                <a href="team.html" class="nav-link active">Команда</a>
+                <a href="index.html#projects" class="nav-link">Проекты</a>
+                <a href="index.html#reference-list" class="nav-link">Референс-лист</a>
+                <a href="index.html#letters" class="nav-link">Письма</a>
+                <a href="index.html#contacts" class="nav-link">Контакты</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Меню">☰</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Page Header (уменьшенный) -->
+        <section class="page-header team-page-header parallax-section" data-speed="0.2">
+            <div class="container">
+                <h1>Команда отдела АСУ и ИТ</h1>
+                <p>10 экспертов, создающих надежные системы автоматизации</p>
+            </div>
+        </section>
+
+        <!-- Team Section (уменьшенные области) -->
+        <section class="section team-page parallax-section" data-speed="0.3">
+            <div class="container">
+                <div class="team-grid-compact" id="teamCompactGrid"></div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__brand">
+                    <div class="logo">АЗСТРАСТСТРОЙ</div>
+                    <p>Инжиниринговая компания для нефтегазовой отрасли</p>
+                </div>
+                <div class="footer__contacts">
+                    <span>📞 +7 (123) 456-78-90</span>
+                    <span>✉️ asu@azstrastroy.ru</span>
+                    <span>📍 Москва, ул. Инженерная, 15</span>
+                </div>
+                <div class="footer__copy">© 2025 Отдел АСУ и ИТ — современные решения для промышленности</div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/carousel.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

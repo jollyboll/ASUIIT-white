@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>АСУ и ИТ | АЗСТРАСТСТРОЙ</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Фоновая видео-карусель -->
+    <div class="video-carousel-bg">
+        <video class="bg-video active" src="assets/videos/bg-1.mp4" autoplay muted loop playsinline></video>
+        <video class="bg-video" src="assets/videos/bg-2.mp4" muted loop playsinline></video>
+        <video class="bg-video" src="assets/videos/bg-3.mp4" muted loop playsinline></video>
+        <video class="bg-video" src="assets/videos/bg-4.mp4" muted loop playsinline></video>
+        <div class="bg-overlay"></div>
+    </div>
+
+    <!-- Хедер -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__container">
+            <div class="logo">
+                <a href="index.html" class="logo__link">
+                    <span class="logo__main">АЗСТРАСТСТРОЙ</span>
+                    <span class="logo__sub">АСУ и ИТ</span>
+                </a>
+            </div>
+            <nav class="nav-links">
+                <a href="#company" class="nav-link">Компания</a>
+                <a href="#asu-it" class="nav-link">АСУ и ИТ</a>
+                <a href="team.html" class="nav-link">Команда</a>
+                <a href="#projects" class="nav-link">Проекты</a>
+                <a href="#reference-list" class="nav-link">Референс-лист</a>
+                <a href="#letters" class="nav-link">Письма</a>
+                <a href="#contacts" class="nav-link">Контакты</a>
+            </nav>
+            <button class="mobile-menu-btn" aria-label="Меню">☰</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section с каруселью справа -->
+        <section class="hero parallax-section" data-speed="0.2">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge">Инжиниринг 4.0</div>
+                    <h1 class="hero__title">Автоматизация <span class="accent">нефтегазового</span> комплекса</h1>
+                    <p class="hero__desc">Отдел АСУ и ИТ — центр цифровой трансформации. Современные решения для ТОП-задач нефтяной и нефтеперерабатывающей промышленности.</p>
+                    <div class="hero__stats">
+                        <div class="stat"><span class="stat__num">15+</span><span class="stat__label">лет экспертизы</span></div>
+                        <div class="stat"><span class="stat__num">120+</span><span class="stat__label">внедренных АСУ ТП</span></div>
+                        <div class="stat"><span class="stat__num">100%</span><span class="stat__label">бесперебойность ИТ</span></div>
+                    </div>
+                </div>
+                <div class="hero__carousel">
+                    <div class="right-carousel-container">
+                        <div class="right-carousel-track" id="rightCarouselTrack">
+                            <div class="right-carousel-slide">
+                                <img src="assets/images/right-carousel/1-neftebazy.png" alt="Нефтебазы">
+                                <div class="slide-caption">Автоматизация нефтебаз: контроль уровня, температуры, учёт продуктов</div>
+                            </div>
+                            <div class="right-carousel-slide">
+                                <img src="assets/images/right-carousel/2-nalivnye-punkty.png" alt="Наливные пункты">
+                                <div class="slide-caption">Наливные пункты: АСУ налива, идентификация транспорта, документооборот</div>
+                            </div>
+                            <div class="right-carousel-slide">
+                                <img src="assets/images/right-carousel/3-rezervuarnye-parki.png" alt="Резервуарные парки">
+                                <div class="slide-caption">Резервуарные парки: уровнемеры, противоаварийная защита, диспетчеризация</div>
+                            </div>
+                            <div class="right-carousel-slide">
+                                <img src="assets/images/right-carousel/4-neftepodgotovka.png" alt="Нефтеподготовка">
+                                <div class="slide-caption">Нефтеподготовка: автоматизация установок подготовки нефти</div>
+                            </div>
+                            <div class="right-carousel-slide">
+                                <img src="assets/images/right-carousel/5-nasosnye-stancii.png" alt="Насосные станции">
+                                <div class="slide-caption">Насосные станции: частотные преобразователи, защита, удалённый мониторинг</div>
+                            </div>
+                            <div class="right-carousel-slide">
+                                <img src="assets/images/right-carousel/6-promyshlennye-obekty.png" alt="Промышленные объекты">
+                                <div class="slide-caption">Промышленные объекты: комплексная автоматизация под ключ</div>
+                            </div>
+                        </div>
+                        <!-- Кнопки навигации удалены -->
+                        <div class="right-carousel-dots" id="rightCarouselDots"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COMPANY SECTION с логотипом вместо статистики -->
+        <section id="company" class="section company parallax-section" data-speed="0.3">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">О головной компании</span>
+                    <h2 class="section-title">АЗСТРАСТСТРОЙ — индустриальный лидер</h2>
+                </div>
+                <div class="company-grid">
+                    <div class="company-info">
+                        <p class="company-desc">ООО «АЗСТРАСТСТРОЙ» — многопрофильный холдинг, специализирующийся на инжиниринге, строительстве объектов «под ключ» и техническом перевооружении предприятий нефтегазового сектора. 15 лет надежности, более 50 реализованных проектов от Сибири до Каспия.</p>
+                        <div class="company-features">
+                            <div class="feature-item">✔️ Собственный парк техники</div>
+                            <div class="feature-item">✔️ Лицензии на особо опасные объекты</div>
+                            <div class="feature-item">✔️ EPC-контракты международного уровня</div>
+                            <div class="feature-item">✔️ Сертификация ISO 9001, 14001, 45001</div>
+                        </div>
+                    </div>
+                    <div class="company-logo-block">
+                        <img src="assets/images/logo-company.png" alt="АЗСТРАСТСТРОЙ" class="company-logo-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ASU & IT SECTION с сервисами-карточками (горизонтально, с модалками) -->
+        <section id="asu-it" class="section asu-it parallax-section" data-speed="0.4">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Цифровой интегратор</span>
+                    <h2 class="section-title">Отдел АСУ и ИТ</h2>
+                </div>
+                
+                <!-- Описание деятельности - РАСШИРЕНО -->
+                <div class="asu-description">
+                    <div class="asu-description-text">
+                        <h3>Комплексные решения в области автоматизации</h3>
+                        <p>Отдел АСУ и ИТ ООО "АЗСТРАСТСТРОЙ" — это команда высококвалифицированных специалистов, предоставляющая полный спектр услуг по автоматизации технологических процессов и IT-инфраструктуры предприятий нефтегазового сектора.</p>
+                        <div class="asu-detailed-text">
+                            <p>Мы специализируемся на создании систем автоматизации технологических процессов (АСУ ТП) любого уровня сложности — от отдельных агрегатов до полномасштабных производств. Наши инженеры разрабатывают программное обеспечение для SCADA-систем, MES-платформ и IIoT-решений, программируют контроллеры ведущих мировых и отечественных производителей (Siemens, Овен, АБАК, Schneider Electric), проектируют и изготавливают шкафы управления и щитовое оборудование под ключ.</p>
+                            <p>В сфере ИТ-инфраструктуры мы предлагаем построение отказоустойчивых сетей, центров обработки данных (ЦОД), внедрение систем кибербезопасности (в соответствии с IEC 62443) и комплексную диспетчеризацию. Каждый этап работ — от технического аудита и проектирования до пусконаладки и сервисного сопровождения — выполняется с соблюдением самых строгих отраслевых стандартов.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Сервисы горизонтально с бэкграунд-картинками -->
+                    <div class="asu-services-horizontal" id="asuServicesContainer"></div>
+                    
+                    <!-- Партнеры с логотипами - В ОДНУ СТРОКУ -->
+                    <div class="asu-partners">
+                        <h3>Официальный системный интегратор</h3>
+                        <div class="partners-logos-row" id="partnersLogosContainer"></div>
+                        <p class="partners-note">* Являемся официальным интегратором и партнером ведущих производителей промышленной автоматизации</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects" class="section projects parallax-section" data-speed="0.5">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Наши работы</span>
+                    <h2 class="section-title">Реализованные проекты</h2>
+                    <p class="section-subtitle">Каждый проект — уникальное решение, разработанное под задачи заказчика</p>
+                </div>
+                <div class="projects-list" id="projectsList"></div>
+            </div>
+        </section>
+
+        <!-- REFERENCE LIST TABLE -->
+        <section id="reference-list" class="section reference-list parallax-section" data-speed="0.6">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Наши работы</span>
+                    <h2 class="section-title">Референс-лист проектов</h2>
+                    <p class="section-subtitle">35 реализованных проектов автоматизации в нефтегазовой отрасли</p>
+                </div>
+                <div class="table-wrapper">
+                    <table class="reference-table">
+                        <thead>
+                            <tr><th>№</th><th>Наименование проекта</th><th>Заказчик</th><th>Год</th><th>Объем работ</th></tr>
+                        </thead>
+                        <tbody id="referenceTableBody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- LETTERS CAROUSEL -->
+        <section id="letters" class="section letters parallax-section" data-speed="0.7">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Признание</span>
+                    <h2 class="section-title">Благодарственные письма</h2>
+                    <p class="section-subtitle">Отзывы и благодарности от наших партнеров</p>
+                </div>
+                <div class="letters-carousel-container">
+                    <div class="letters-carousel">
+                        <div class="carousel-track" id="lettersTrack"></div>
+                    </div>
+                    <button class="carousel-btn letters-prev">‹</button>
+                    <button class="carousel-btn letters-next">›</button>
+                    <div class="carousel-dots" id="lettersDots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- НОВАЯ СЕКЦИЯ: КОНТАКТЫ -->
+        <section id="contacts" class="section contacts parallax-section" data-speed="0.8">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Свяжитесь с нами</span>
+                    <h2 class="section-title">Контакты отдела АСУ и ИТ</h2>
+                    <p class="section-subtitle">Мы всегда открыты для новых проектов и сотрудничества</p>
+                </div>
+                <div class="contacts-grid">
+                    <div class="contacts-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <h4>Адрес офиса</h4>
+                                <p>г. Москва, ул. Инженерная, д. 15, бизнес-центр "Технопарк", офис 407</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <h4>Телефон</h4>
+                                <p>+7 (495) 123-45-67 (многоканальный)</p>
+                                <p>+7 (916) 123-45-67 (отдел АСУ)</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">✉️</span>
+                            <div>
+                                <h4>Email</h4>
+                                <p>asu@azstrastroy.ru — общие вопросы</p>
+                                <p>project@azstrastroy.ru — коммерческие предложения</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">⏰</span>
+                            <div>
+                                <h4>Режим работы</h4>
+                                <p>Пн–Пт: 9:00–18:00 (без обеда)</p>
+                                <p>Сб–Вс: выходной</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contacts-map">
+                        <!-- Яндекс.Карта (iframe) -->
+                        <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3A1234567890abcdef&source=constructor" width="100%" height="100%" frameborder="0" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="container footer__container">
+                <div class="footer__brand">
+                    <div class="logo">АЗСТРАСТСТРОЙ</div>
+                    <p>Инжиниринговая компания для нефтегазовой отрасли</p>
+                </div>
+                <div class="footer__contacts">
+                    <span>📞 +7 (123) 456-78-90</span>
+                    <span>✉️ asu@azstrastroy.ru</span>
+                    <span>📍 Москва, ул. Инженерная, 15</span>
+                </div>
+                <div class="footer__copy">© 2025 Отдел АСУ и ИТ — современные решения для промышленности</div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Модальные окна для сервисов -->
+    <div id="modal-software" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Разработка ПО</h3>
+            <p>Создание специализированного программного обеспечения для АСУ ТП, SCADA-систем, MES и IIoT решений. Разработка ведется на современных языках программирования (C++, C#, Python, JavaScript) с использованием промышленных баз данных и облачных технологий.</p>
+            <ul><li>✓ SCADA-системы (MasterSCADA, WinCC, Trace Mode)</li><li>✓ MES-системы и производственная аналитика</li><li>✓ Web-интерфейсы для удаленного мониторинга</li><li>✓ Мобильные приложения для оперативного контроля</li></ul>
+        </div>
+    </div>
+
+    <div id="modal-cabinets" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Разработка шкафов управления</h3>
+            <p>Проектирование и изготовление шкафов автоматики, щитов управления, панелей оператора под ключ. Соответствие требованиям ГОСТ, ПУЭ, взрывозащита (Ex).</p>
+            <ul><li>✓ Шкафы управления насосными агрегатами</li><li>✓ Щиты автоматики для технологических установок</li><li>✓ Панели оператора и диспетчерские пульты</li><li>✓ Сертификация и испытания</li></ul>
+        </div>
+    </div>
+
+    <div id="modal-plc" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Программирование контроллеров</h3>
+            <p>Разработка алгоритмов и программирование PLC (Siemens, Овен, АБАК, Schneider Electric, Mitsubishi) на языках стандарта IEC 61131-3 (LAD, FBD, ST, SFC).</p>
+            <ul><li>✓ Разработка логики управления и противоаварийной защиты</li><li>✓ Оптимизация алгоритмов для повышения эффективности</li><li>✓ Интеграция с SCADA и MES</li><li>✓ Удаленный мониторинг и диагностика</li></ul>
+        </div>
+    </div>
+
+    <div id="modal-automation" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Создание систем автоматизации</h3>
+            <p>Комплексная автоматизация технологических процессов любого уровня сложности: от отдельных агрегатов до полномасштабных производств.</p>
+            <ul><li>✓ АСУ ТП для установок первичной/вторичной переработки</li><li>✓ Автоматизация резервуарных парков и наливных пунктов</li><li>✓ Системы учета нефтепродуктов</li><li>✓ Противопожарная автоматика</li></ul>
+        </div>
+    </div>
+
+    <div id="modal-commissioning" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Пусконаладка</h3>
+            <p>Шеф-монтаж, пусконаладочные работы, обучение персонала. Полное сопровождение на этапе ввода в эксплуатацию.</p>
+            <ul><li>✓ Выезд инженеров на объект</li><li>✓ Настройка оборудования и ПО</li><li>✓ Проведение комплексных испытаний</li><li>✓ Обучение операторов и технологов</li></ul>
+        </div>
+    </div>
+
+    <div id="modal-operation" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Ввод в эксплуатацию</h3>
+            <p>Полное сопровождение при вводе систем автоматизации в промышленную эксплуатацию. Получение разрешительной документации.</p>
+            <ul><li>✓ Подготовка исполнительной документации</li><li>✓ Согласование с надзорными органами</li><li>✓ Гарантийное и постгарантийное обслуживание</li><li>✓ Круглосуточная техническая поддержка</li></ul>
+        </div>
+    </div>
+
+    <div id="modal-turnkey" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h3>Проекты "под ключ"</h3>
+            <p>Реализация проектов полного цикла: от технического задания до сдачи объекта в эксплуатацию. Единый ответственный исполнитель.</p>
+            <ul><li>✓ Техническое обследование и разработка ТЗ</li><li>✓ Проектирование, поставка оборудования</li><li>✓ Монтаж, пусконаладка, обучение</li><li>✓ Сервисное обслуживание и сопровождение</li></ul>
+        </div>
+    </div>
+
+    <script src="js/carousel.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

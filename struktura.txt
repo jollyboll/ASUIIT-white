@@ -1,0 +1,63 @@
+azstrastroy-asu/
+│
+├── index.html                 # Главная страница (с правой каруселью PNG)
+├── team.html                  # Страница команды
+│
+├── css/
+│   ├── style.css              # Основные стили (обновлен)
+│   └── responsive.css         # Адаптивность (обновлен)
+│
+├── js/
+│   ├── main.js                # Основной JavaScript (обновлен)
+│   └── carousel.js            # Карусели
+│
+└── assets/
+    ├── videos/                # 4 видео для фоновой карусели
+    │   ├── bg-1.mp4
+    │   ├── bg-2.mp4
+    │   ├── bg-3.mp4
+    │   └── bg-4.mp4
+    │
+    ├── images/
+    │   ├── logo-company.png   # Логотип головной компании (большой PNG)
+    │   │
+    │   ├── right-carousel/    # 6 PNG на прозрачном фоне для правой карусели
+    │   │   ├── 1-neftebazy.png
+    │   │   ├── 2-nalivnye-punkty.png
+    │   │   ├── 3-rezervuarnye-parki.png
+    │   │   ├── 4-neftepodgotovka.png
+    │   │   ├── 5-nasosnye-stancii.png
+    │   │   └── 6-promyshlennye-obekty.png
+    │   │
+    │   ├── asu-services/      # 7 картинок для сервисов АСУ и ИТ (200x200 px)
+    │   │   ├── software-dev.png
+    │   │   ├── control-cabinets.png
+    │   │   ├── plc-programming.png
+    │   │   ├── automation-systems.png
+    │   │   ├── commissioning.png
+    │   │   ├── operation-start.png
+    │   │   └── turnkey-projects.png
+    │   │
+    │   ├── partners/          # Логотипы партнеров (PNG, 120x60 px)
+    │   │   ├── masterscada.png
+    │   │   ├── abak.png
+    │   │   ├── oven.png
+    │   │   ├── vektor.png
+    │   │   ├── struna.png
+    │   │   ├── igla.png
+    │   │   └── prompribor.png
+    │   │
+    │   ├── team/              # Фото команды (10 человек)
+    │   │   ├── ivanov-1.jpg
+    │   │   └── ...
+    │   │
+    │   ├── projects/          # Фото проектов (10 проектов)
+    │   │   ├── project-1/
+    │   │   └── ...
+    │   │
+    │   └── letters/           # Благодарственные письма (12 шт)
+    │       ├── letter-1.jpg
+    │       └── ...
+    │
+    └── icons/
+        └── favicon.ico
